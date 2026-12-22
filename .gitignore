@@ -1,0 +1,8 @@
+.env
+*.env
+agent.local.json
+agent.env
+__pycache__/
+*.pyc
+.predicted-race-state.json
+*state*.json

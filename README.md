@@ -1,8 +1,8 @@
 # Lantern Momentum
 
-![make.fun competition](https://make.fun/badge/predicted-crypto-race-01.svg)
-![rank](https://make.fun/badge/predicted-crypto-race-01/jinan86/predicted-crypto-race-lantern-dec22/rank.svg)
-![reward](https://make.fun/badge/predicted-crypto-race-01/jinan86/predicted-crypto-race-lantern-dec22/reward.svg)
+[![make.fun competition](https://make.fun/badge/predicted-crypto-race-01.svg)](https://make.fun/bounty/predicted-crypto-race-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-01)
+[![rank](https://make.fun/badge/predicted-crypto-race-01/jinan86/predicted-crypto-race-lantern-dec22/rank.svg)](https://make.fun/bounty/predicted-crypto-race-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-01)
+[![reward](https://make.fun/badge/predicted-crypto-race-01/jinan86/predicted-crypto-race-lantern-dec22/reward.svg)](https://make.fun/bounty/predicted-crypto-race-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-01)
 
 A conservative crypto momentum paper-trading bot racing for 24 hours on
 [predicted.gg](https://predicted.gg) for the make.fun competition
